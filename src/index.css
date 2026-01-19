@@ -1,13 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
 body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  background-color: #86acd8;
+  background-image: url('/public/Cloud.svg');
 }
+
 
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
+}
+
+@font-face {
+  font-family: 'PixarFont';
+  src: url('/Users/jesuisbatman/Downloads/pixarFont.ttf') format('truetype');
+}
+
+.font-pixar {
+  font-family: 'PixarFont', sans-serif;
+  font-weight: 100;
+}
+
+@font-face {
+  font-family: 'Pixar';
+  src: url('/Users/jesuisbatman/Downloads/Pixar.ttf') format('truetype');
+}
+
+.pixar {
+  font-family: 'Pixar', sans-serif;
+}
+
+
+@font-face {
+  font-family: 'PixarFontRegular';
+  src: url('/Users/jesuisbatman/Downloads/NewWaltDisneyFontRegular.ttf') format('truetype');
+}
+
+.PixarFontRegular {
+  font-family: 'PixarFontRegular', sans-serif;
+}
+
+
+
+@font-face {
+  font-family: 'bighero';
+  src: url('/Users/jesuisbatman/Downloads/bighero.ttf') format('truetype');
+}
+
+.bighero {
+  font-family: 'bighero', sans-serif;
+}
+
+
+@font-face {
+  font-family: 'MonstersIncFont';
+  src: url('/Users/jesuisbatman/Downloads/MonstersIncFont.ttf') format('truetype');
+}
+
+.MonstersIncFont {
+  font-family: 'MonstersIncFont', sans-serif;
+}
+
+@font-face {
+  font-family: 'spaceRangerFont';
+  src: url('/Users/jesuisbatman/Downloads/spaceRangerFont.ttf') format('truetype');
+}
+
+.spaceRangerFont {
+  font-family: 'spaceRangerFont', sans-serif;
+}
+
+
+
+@font-face {
+  font-family: 'ToyStory2';
+  src: url('/Users/jesuisbatman/Downloads/ToyStory2.ttf') format('truetype');
+}
+
+.ToyStory2 {
+  font-family: 'ToyStory2', sans-serif;
+}
+
+.green_buzz{
+  color:#69BD44
+}
+
+.purple_buzz{
+  color:#753C97
+}
+
+
+.white_buzz{
+  color:#FFFDFE
+}
+
+.red_buzz{
+  color: #D2222F
+}
+
+.bob{
+  color:#CEF75A
+}
+
+.baymax_red{
+  color:#BD252B
+}
+
+.baymax_purple{
+  color:#3E2E85
 }
